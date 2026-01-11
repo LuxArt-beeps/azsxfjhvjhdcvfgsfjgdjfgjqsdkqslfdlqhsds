@@ -1,0 +1,39 @@
+{
+    "warnings": {
+        "1301868843949359175": [
+            {
+                "reason": "test",
+                "moderator": "757596358067748956",
+                "date": "2026-01-03T21:56:55.519849"
+            }
+        ],
+        "757596358067748956": [
+            {
+                "reason": "t'es beau",
+                "moderator": "1075534029421551626",
+                "date": "2026-01-03T22:35:07.151396"
+            }
+        ]
+    },
+    "muted_words": [],
+    "reminders": [],
+    "music_queue": {},
+    "guild_config": {
+        "1457108011784077617": {
+            "welcome_channel": 1457108012815614015,
+            "welcome_message": "bienvenue",
+            "banned_words": [],
+            "automod": {
+                "spam": true,
+                "mentions": true,
+                "links": true
+            }
+        }
+    },
+    "user_levels": {},
+    "marriages": {
+        "1301868843949359175": "757596358067748956"
+    },
+    "user_profiles": {},
+    "reputation": {}
+}
